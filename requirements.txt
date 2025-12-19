@@ -1,0 +1,10 @@
+speechrecognition
+pyaudio
+
+langchain-google-genai
+langchain
+pyttsx3
+
+python-dotenv
+pyautogui
+pywhatkit
